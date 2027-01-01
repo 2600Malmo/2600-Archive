@@ -30,6 +30,9 @@ Some of the speakers wanted make their slide deck available for public, for thos
 
 Can't remember which month a talk was in? [Search all talks](pages/search), or browse [by speaker](pages/speakers) or [by tag](pages/tags).
 
+### 2027  
+- [January](pages/January2027)
+
 ### 2026  
 - [December](pages/December2026)
 - [November](pages/November2026)
